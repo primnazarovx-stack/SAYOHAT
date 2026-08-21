@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sayohat — Dunyo Boylab</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<style>
+    * {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+  background-color: #f8f9fa;
+  color: #333;
+}
+
+/* Navbar Style */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 80px;
+  background-color: #ffffff;
+  box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+
+.logo {
+  font-size: 24px;
+  font-weight: bold;
+  color: #007bff;
+}
+
+.logo span {
+  color: #ff6b6b;
+}
+
+.nav-links {
+  list-style: none;
+  display: flex;
+  gap: 25px;
+}
+
+.nav-links a {
+  text-decoration: none;
+  color: #555;
+  font-weight: 500;
+  transition: color 0.3s;
+}
+
+.nav-links a:hover {
+  color: #007bff;
+}
+
+/* Hero Section */
+.hero {
+  height: 80vh;
+  background: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)), 
+              url('https://images.unsplash.com/photo-1488646953014-85cb44e25828?auto=format&fit=crop&w=1500&q=80') center/cover no-repeat;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  color: #ffffff;
+}
+
+.hero-content h1 {
+  font-size: 48px;
+  margin-bottom: 15px;
+}
+
+.hero-content p {
+  font-size: 20px;
+  margin-bottom: 25px;
+}
+
+.btn {
+  padding: 12px 30px;
+  background-color: #007bff;
+  color: white;
+  text-decoration: none;
+  border-radius: 25px;
+  font-weight: bold;
+  transition: background 0.3s;
+}
+
+.btn:hover {
+  background-color: #0056b3;
+}
+
+/* Tours Section */
+.tours {
+  padding: 60px 80px;
+  text-align: center;
+}
+
+.tours h2 {
+  font-size: 32px;
+  margin-bottom: 40px;
+}
+
+.tour-grid {
+  display: flex;
+  gap: 30px;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+.tour-card {
+  background: white;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+  width: 300px;
+  text-align: left;
+  transition: transform 0.3s;
+}
+
+.tour-card:hover {
+  transform: translateY(-8px);
+}
+
+.tour-card img {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+}
+
+.tour-info {
+  padding: 20px;
+}
+
+.tour-info h3 {
+  margin-bottom: 10px;
+}
+
+.tour-info p {
+  color: #666;
+  font-size: 14px;
+  margin-bottom: 15px;
+}
+
+.price {
+  font-weight: bold;
+  color: #ff6b6b;
+  font-size: 18px;
+}
+
+/* Footer */
+footer {
+  text-align: center;
+  padding: 20px;
+  background-color: #222;
+  color: #fff;
+  margin-top: 40px;
+}
+</style>
+<body>
+
+  <!-- Header Section -->
+  <header class="navbar">
+    <div class="logo">Sayohat<span>Uz</span></div>
+    <nav>
+      <ul class="nav-links">
+        <li><a href="#home">Bosh sahifa</a></li>
+        <li><a href="#tours">Turlar</a></li>
+        <li><a href="#about">Biz haqimizda</a></li>
+        <li><a href="#contact">Aloqa</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- Hero Section -->
+  <section id="home" class="hero">
+    <div class="hero-content">
+      <h1>Dunyoni Biz Bilan Kashing</h1>
+      <p>Eng go'zal va unutilmas manzillarga sayohat qiling.</p>
+      <a href="#tours" class="btn">Turlarni Ko'rish</a>
+    </div>
+  </section>
+
+  <!-- Tours Section -->
+  <section id="tours" class="tours">
+    <h2>Ommabop Yo'nalishlar</h2>
+    <div class="tour-grid">
+      
+      <div class="tour-card">
+        <img src="https://images.unsplash.com/photo-1537996194471-e657df975ab4?auto=format&fit=crop&w=600&q=80" alt="Bali">
+        <div class="tour-info">
+          <h3>Bali, Indoneziya</h3>
+          <p>Tropik plyajlar va betakror tabiat bag'rida hordiq chiqaring.</p>
+          <span class="price">$850</span>
+        </div>
+      </div>
+
+      <div class="tour-card">
+        <img src="https://images.unsplash.com/photo-1502602898657-3e91760cbb34?auto=format&fit=crop&w=600&q=80" alt="Parij">
+        <div class="tour-info">
+          <h3>Parij, Fransiya</h3>
+          <p>Sevishganlar shahri va tarixiy obidalarga boy unutilmas maskan.</p>
+          <span class="price">$1,200</span>
+        </div>
+      </div>
+
+      <div class="tour-card">
+        <img src="https://images.unsplash.com/photo-1512453979798-5ea266f8880c?auto=format&fit=crop&w=600&q=80" alt="Dubay">
+        <div class="tour-info">
+          <h3>Dubay, BAA</h3>
+          <p>Zamonaviy arxitektura va hashamatli hordiq maskani.</p>
+          <span class="price">$950</span>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <p>&copy; 2026 SayohatUz. Barcha huquqlar himoyalangan.XUSANBOY</p>
+  </footer>
+
+</body>
+</html>
